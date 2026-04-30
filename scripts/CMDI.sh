@@ -1,0 +1,1 @@
+python ./scripts/run_benchmark.py --config-path "unfixed_detect_score_multi_config.json" --data-name-list "synthetic_glo0.048.csv" --model-name "own.CMDI"  --gpus 0 --num-workers 1 --timeout 60000 --save-path "score/CMDI" --model-hyper-params "{\"lr\": 0.001, \"seq_len\": 192,  \"batch_size\": 256}" --seed 2023 --using_pretrain 0
